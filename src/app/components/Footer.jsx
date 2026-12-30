@@ -29,7 +29,7 @@ function Footer() {
               ✔ 081-123-456-789
             </AnimatedSpan>
             <TypingAnimation className="text-white">
-              &copy;Hak Cipta 2027
+              &copy; Copy 2027
             </TypingAnimation>
           </Terminal>
         </div>

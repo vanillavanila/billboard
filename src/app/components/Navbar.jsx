@@ -48,7 +48,7 @@ const Navbar = () => {
   return (
     <header className="pointer-events-none fixed inset-x-0 bottom-0 z-50 flex w-full flex-col items-center gap-2.5 px-4 pb-3 sm:top-6 sm:bottom-auto sm:pb-0 sm:px-6 lg:px-8">
       <div
-        className={`pointer-events-auto flex w-full items-center justify-between transition-all duration-300 ${
+        className={`pointer-events-auto flex w-full items-center justify-evenly md:justify-between transition-all duration-300 ${
           isScrolled
             ? "max-w-xl sm:max-w-2xl xl:max-w-4xl 2xl:max-w-5xl"
             : "max-w-2xl sm:max-w-4xl xl:max-w-6xl 2xl:max-w-7xl"
