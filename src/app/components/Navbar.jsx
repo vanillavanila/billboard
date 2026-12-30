@@ -64,7 +64,7 @@ const Navbar = () => {
       {open && (
         <nav
           aria-label="Navigasi utama"
-          className={`pointer-events-auto poppins-extrabold flex w-full flex-col rounded-2xl transition-all duration-300 ease-in-out ${
+          className={`pointer-events-auto dark:bg-white poppins-extrabold flex w-full flex-col rounded-2xl transition-all duration-300 ease-in-out ${
             isScrolled
               ? "max-w-md bg-zinc-900/90 px-4 py-3 text-white shadow-xl backdrop-blur-md dark:bg-white/90 dark:text-zinc-900 sm:max-w-2xl sm:flex-row sm:items-center sm:px-5 sm:py-3.5 xl:max-w-4xl 2xl:max-w-5xl"
               : "max-w-2xl bg-zinc-900 px-5 py-4 text-white shadow-lg dark:bg-white dark:text-zinc-900 sm:max-w-4xl sm:flex-row sm:items-center sm:px-6 sm:py-4 xl:max-w-6xl 2xl:max-w-7xl 2xl:px-8 2xl:py-5"
