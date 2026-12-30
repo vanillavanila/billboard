@@ -18,23 +18,23 @@ import {
 
 const Hero = () => {
   return (
-    <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 xl:max-w-[1440px] 2xl:max-w-[1600px]">
+    <div className="mx-auto w-full max-w-7xl px-4 pb-20 sm:px-6 sm:pb-0 lg:px-8 xl:max-w-[1440px] 2xl:max-w-[1600px]">
       {/* Light Mode Hero */}
-      <section className="relative mt-24 min-h-[540px] h-[75vh] max-h-[820px] w-full overflow-hidden rounded-2xl border border-zinc-200/70 shadow-lg dark:hidden lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
+      <section className="relative mt-6 flex min-h-[560px] w-full flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200/70 shadow-lg dark:hidden sm:mt-24 sm:block sm:h-[75vh] sm:max-h-[820px] lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
         <video
           src="/assets/car_drive.mp4"
           autoPlay
           loop
           muted
           playsInline
-          className="h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none absolute top-5 left-4 z-10 h-[140px] w-[85%] max-w-md overflow-hidden sm:top-8 sm:left-8 sm:h-[180px] lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
+        <div className="pointer-events-none relative z-10 h-[120px] w-[85%] max-w-sm overflow-hidden pt-5 pl-4 sm:absolute sm:top-8 sm:left-8 sm:h-[180px] sm:w-auto sm:max-w-md sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
           <VideoText src="/assets/cras.mp4">CARS</VideoText>
         </div>
 
-        <div className="absolute inset-x-0 bottom-0 z-20 flex flex-col justify-end gap-4 bg-gradient-to-t from-black/75 via-black/35 to-transparent p-4 sm:p-6 lg:flex-row lg:items-end lg:justify-between lg:gap-6 lg:p-10">
+        <div className="relative z-20 mt-auto flex flex-col justify-end gap-4 bg-gradient-to-t from-black/75 via-black/40 to-transparent p-4 sm:absolute sm:inset-x-0 sm:bottom-0 sm:mt-0 sm:p-6 lg:flex-row lg:items-end lg:justify-between lg:gap-6 lg:p-10">
           <div className="w-full max-w-md rounded-2xl bg-black/45 p-4 text-white backdrop-blur-md sm:p-5 lg:max-w-lg xl:max-w-xl xl:p-6">
             <div className="text-2xl font-bold leading-tight sm:text-3xl lg:text-4xl xl:text-5xl">
               <TypingAnimation loop>Grow Your Business</TypingAnimation>
@@ -49,7 +49,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className="w-full max-w-xs self-end sm:max-w-sm lg:w-80 xl:w-96 2xl:w-[440px]">
+          <div className="w-full max-w-xs self-end sm:max-w-sm lg:w-80 xl:w-96 2xl:w-[460px]">
             <HeroVideoDialog
               className="block w-full overflow-hidden rounded-xl shadow-xl dark:hidden"
               animationStyle="from-center"
@@ -62,21 +62,21 @@ const Hero = () => {
       </section>
 
       {/* Dark Mode Hero */}
-      <section className="relative mt-24 hidden min-h-[540px] h-[75vh] max-h-[820px] w-full flex-col overflow-hidden rounded-2xl border border-zinc-800 shadow-xl dark:flex lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
+      <section className="relative mt-6 hidden min-h-[560px] w-full flex-col justify-between overflow-hidden rounded-2xl border border-zinc-800 shadow-xl dark:flex sm:mt-24 sm:h-[75vh] sm:max-h-[820px] lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
         <video
           src="/assets/phone.mp4"
           autoPlay
           loop
           muted
           playsInline
-          className="h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none absolute top-5 left-0 z-10 h-[130px] w-[75%] max-w-sm overflow-hidden sm:top-8 sm:left-8 sm:h-[170px] lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
+        <div className="pointer-events-none relative z-10 h-[120px] w-[75%] max-w-xs overflow-hidden pt-5 pl-4 sm:absolute sm:top-8 sm:left-8 sm:h-[170px] sm:w-auto sm:max-w-sm sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
           <VideoText src="/assets/walppaper.mp4">PHONE</VideoText>
         </div>
 
-        <div className="pointer-events-none absolute top-6 right-4 z-20 sm:top-1/2 sm:right-8 sm:-translate-y-1/2 lg:right-12">
+        <div className="pointer-events-none relative z-20 flex justify-end px-4 sm:absolute sm:top-1/2 sm:right-8 sm:block sm:-translate-y-1/2 sm:px-0 lg:right-12">
           <Android
             className="h-auto w-[140px] max-w-full drop-shadow-2xl sm:w-[210px] lg:w-[250px] xl:w-[290px]"
             src="/assets/ICE_BEAR.png"
@@ -110,7 +110,7 @@ const Hero = () => {
           </Android>
         </div>
 
-        <div className="relative z-20 -mt-36 max-w-md rounded-2xl bg-black/65 p-4 text-white backdrop-blur-md sm:absolute sm:bottom-8 sm:left-8 sm:mt-0 sm:p-5 lg:left-10 lg:max-w-lg xl:max-w-xl xl:p-6">
+        <div className="relative z-20 mx-4 mt-4 mb-4 max-w-md rounded-2xl bg-black/65 p-4 text-white backdrop-blur-md sm:absolute sm:bottom-8 sm:left-8 sm:mx-0 sm:mt-0 sm:mb-0 sm:p-5 lg:left-10 lg:max-w-lg xl:max-w-xl xl:p-6">
           <div className="text-2xl font-bold leading-tight sm:text-3xl lg:text-4xl xl:text-5xl">
             <TypingAnimation loop>Grow Your Business</TypingAnimation>
           </div>
