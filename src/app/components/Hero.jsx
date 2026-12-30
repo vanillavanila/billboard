@@ -1,5 +1,6 @@
 "use client"
-import React from 'react'
+
+import React from "react"
 import { VideoText } from "@/components/ui/video-text"
 import { TypingAnimation } from "@/components/ui/typing-animation"
 import { Android } from "@/components/ui/android"
@@ -17,34 +18,9 @@ import {
 
 const Hero = () => {
   return (
-    <div>
+    <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 xl:max-w-[1440px] 2xl:max-w-[1600px]">
       {/* Light Mode Hero */}
-      <section className="relative mt-20 h-screen w-full max-w-7xl overflow-hidden rounded-xl dark:hidden">
-        <div className='flex justify-between absolute bottom-0 w-full p-5 mt-5'>
-        <div className="max-w-md rounded-xl bg-black/35 p-4 backdrop-blur-xs md:left-10">
-          <div className="text-3xl font-bold text-white md:text-4xl">
-            <TypingAnimation loop>Grow Your Business</TypingAnimation>
-          </div>
-          <div className="poppins-light mt-3 space-y-3 text-base font-semibold text-white md:text-xl">
-            <p>
-              Berkembang lebih cepat dengan jaringan lebih luas hingga ke seluruh dunia.
-            </p>
-            <p>
-              Komersialisasi digital membantu mempercepat penyebaran usaha dari pelosok hingga ke mancanegara.
-            </p>
-          </div>
-        </div>
-        <div className="">
-            <HeroVideoDialog
-            className="block dark:hidden z-200"
-            animationStyle="from-center"
-            videoSrc="https://www.example.com/dummy-video"
-            thumbnailSrc="https://www.example.com/dummy-thumbnail.png"
-            thumbnailAlt="Dummy Video Thumbnail"
-            />
-        </div>
-        </div>
-
+      <section className="relative mt-24 min-h-[540px] h-[75vh] max-h-[820px] w-full overflow-hidden rounded-2xl border border-zinc-200/70 shadow-lg dark:hidden lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
         <video
           src="/assets/car_drive.mp4"
           autoPlay
@@ -54,28 +30,39 @@ const Hero = () => {
           className="h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none absolute top-10 left-6 z-10 h-[220px] w-full max-w-xl overflow-hidden md:left-10">
+        <div className="pointer-events-none absolute top-5 left-4 z-10 h-[140px] w-[85%] max-w-md overflow-hidden sm:top-8 sm:left-8 sm:h-[180px] lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
           <VideoText src="/assets/cras.mp4">CARS</VideoText>
         </div>
 
+        <div className="absolute inset-x-0 bottom-0 z-20 flex flex-col justify-end gap-4 bg-gradient-to-t from-black/75 via-black/35 to-transparent p-4 sm:p-6 lg:flex-row lg:items-end lg:justify-between lg:gap-6 lg:p-10">
+          <div className="w-full max-w-md rounded-2xl bg-black/45 p-4 text-white backdrop-blur-md sm:p-5 lg:max-w-lg xl:max-w-xl xl:p-6">
+            <div className="text-2xl font-bold leading-tight sm:text-3xl lg:text-4xl xl:text-5xl">
+              <TypingAnimation loop>Grow Your Business</TypingAnimation>
+            </div>
+            <div className="poppins-light mt-2.5 space-y-2 text-sm font-medium leading-relaxed sm:mt-3 sm:space-y-3 sm:text-base lg:text-lg xl:text-xl">
+              <p>
+                Berkembang lebih cepat dengan jaringan lebih luas hingga ke seluruh dunia.
+              </p>
+              <p>
+                Komersialisasi digital membantu mempercepat penyebaran usaha dari pelosok hingga ke mancanegara.
+              </p>
+            </div>
+          </div>
+
+          <div className="w-full max-w-xs self-end sm:max-w-sm lg:w-80 xl:w-96 2xl:w-[440px]">
+            <HeroVideoDialog
+              className="block w-full overflow-hidden rounded-xl shadow-xl dark:hidden"
+              animationStyle="from-center"
+              videoSrc="/assets/project_charter.mp4"
+              thumbnailSrc="/assets/thumbnail.jpeg"
+              thumbnailAlt="project charter"
+            />
+          </div>
+        </div>
       </section>
 
       {/* Dark Mode Hero */}
-      <section className="relative mt-20 hidden h-screen w-full max-w-7xl flex-col overflow-hidden rounded-xl dark:flex">
-        <div className="absolute bottom-8 left-6 z-20 max-w-md rounded-xl bg-black/60 p-4 backdrop-blur-xs md:left-10">
-          <div className="text-3xl font-bold text-white md:text-4xl">
-            <TypingAnimation loop>Grow Your Business</TypingAnimation>
-          </div>
-          <div className="poppins-light mt-3 space-y-3 text-base font-semibold text-white md:text-xl">
-            <p>
-              Berkembang lebih cepat dengan jaringan lebih luas hingga ke seluruh dunia.
-            </p>
-            <p>
-              Komersialisasi digital membantu mempercepat penyebaran usaha dari pelosok hingga ke mancanegara.
-            </p>
-          </div>
-        </div>
-
+      <section className="relative mt-24 hidden min-h-[540px] h-[75vh] max-h-[820px] w-full flex-col overflow-hidden rounded-2xl border border-zinc-800 shadow-xl dark:flex lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
         <video
           src="/assets/phone.mp4"
           autoPlay
@@ -85,42 +72,56 @@ const Hero = () => {
           className="h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none absolute top-10 left-6 z-10 h-[220px] w-full max-w-xl overflow-hidden md:left-10">
+        <div className="pointer-events-none absolute top-5 left-0 z-10 h-[130px] w-[75%] max-w-sm overflow-hidden sm:top-8 sm:left-8 sm:h-[170px] lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
           <VideoText src="/assets/walppaper.mp4">PHONE</VideoText>
         </div>
 
-        <div className="pointer-events-none absolute top-1/2 right-6 z-10 -translate-y-1/2 md:right-12">
+        <div className="pointer-events-none absolute top-6 right-4 z-20 sm:top-1/2 sm:right-8 sm:-translate-y-1/2 lg:right-12">
           <Android
-            className="h-auto w-[240px] max-w-full drop-shadow-xl md:w-[260px]"
+            className="h-auto w-[140px] max-w-full drop-shadow-2xl sm:w-[210px] lg:w-[250px] xl:w-[290px]"
             src="/assets/ICE_BEAR.png"
             role="img"
             aria-label="Android lock screen at 9:41 with a desert highway wallpaper"
           >
             <div
               aria-hidden="true"
-              className="flex size-full flex-col items-center bg-linear-to-b from-white/25 via-transparent to-black/50 text-neutral-900"
+              className="flex size-full flex-col items-center bg-gradient-to-b from-white/25 via-transparent to-black/50 text-neutral-900"
             >
-              <div className="flex h-11 w-full items-center gap-1 px-7">
-                <span className="mr-auto text-sm font-medium">Magic</span>
-                <Wifi className="size-4" />
-                <Signal className="size-4" />
-                <BatteryFull className="size-5" />
+              <div className="flex h-9 w-full items-center gap-1 px-4 text-xs sm:h-11 sm:px-7 sm:text-sm">
+                <span className="mr-auto font-medium">Magic</span>
+                <Wifi className="size-3.5 sm:size-4" />
+                <Signal className="size-3.5 sm:size-4" />
+                <BatteryFull className="size-4 sm:size-5" />
               </div>
-              <LockKeyhole className="mt-5 size-5" />
-              <div className="mt-10 flex items-center gap-2 text-lg font-medium">
-                Tue, May 20 <Sun className="ml-1 size-5" /> 73°
+              <LockKeyhole className="mt-3 size-4 sm:mt-5 sm:size-5" />
+              <div className="mt-5 flex items-center gap-1.5 text-xs font-medium sm:mt-10 sm:gap-2 sm:text-lg">
+                Tue, May 20 <Sun className="ml-0.5 size-3.5 sm:ml-1 sm:size-5" /> 73°
               </div>
-              <div className="pr-2 text-[124px] leading-none font-medium tracking-[-0.075em] tabular-nums">
+              <div className="pr-1 text-[56px] leading-none font-medium tracking-[-0.075em] tabular-nums sm:pr-2 sm:text-[96px] lg:text-[120px]">
                 9:41
               </div>
-              <Fingerprint className="mt-auto size-12 text-white" strokeWidth={1.5} />
-              <div className="mt-16 flex w-full justify-between px-6 text-white">
-                <Flashlight className="size-12 rounded-full bg-white/20 p-3" />
-                <Camera className="size-12 rounded-full bg-white/20 p-3" />
+              <Fingerprint className="mt-auto size-8 text-white sm:size-12" strokeWidth={1.5} />
+              <div className="mt-6 flex w-full justify-between px-4 text-white sm:mt-14 sm:px-6">
+                <Flashlight className="size-8 rounded-full bg-white/20 p-2 sm:size-12 sm:p-3" />
+                <Camera className="size-8 rounded-full bg-white/20 p-2 sm:size-12 sm:p-3" />
               </div>
-              <div className="mt-5 mb-3 h-1 w-28 rounded-full bg-white" />
+              <div className="mt-3 mb-2 h-1 w-20 rounded-full bg-white sm:mt-5 sm:mb-3 sm:w-28" />
             </div>
           </Android>
+        </div>
+
+        <div className="relative z-20 -mt-36 max-w-md rounded-2xl bg-black/65 p-4 text-white backdrop-blur-md sm:absolute sm:bottom-8 sm:left-8 sm:mt-0 sm:p-5 lg:left-10 lg:max-w-lg xl:max-w-xl xl:p-6">
+          <div className="text-2xl font-bold leading-tight sm:text-3xl lg:text-4xl xl:text-5xl">
+            <TypingAnimation loop>Grow Your Business</TypingAnimation>
+          </div>
+          <div className="poppins-light mt-2.5 space-y-2 text-sm font-medium leading-relaxed sm:mt-3 sm:space-y-3 sm:text-base lg:text-lg xl:text-xl">
+            <p>
+              Berkembang lebih cepat dengan jaringan lebih luas hingga ke seluruh dunia.
+            </p>
+            <p>
+              Komersialisasi digital membantu mempercepat penyebaran usaha dari pelosok hingga ke mancanegara.
+            </p>
+          </div>
         </div>
       </section>
     </div>
