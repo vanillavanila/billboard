@@ -46,16 +46,16 @@ function Footer() {
         <div className="w-full max-w-2xl p-5 flex just mt-5 md:mt-20">
          <Terminal className="border-black text-black">
             <TypingAnimation className="text-black">
-              pnpm dlx shadcn@latest init
+              Kontak
             </TypingAnimation>
             <AnimatedSpan className="text-black">
-              ✔ Preflight checks.
+              ✔ indra@gmail.com
             </AnimatedSpan>
             <AnimatedSpan className="text-black">
-              ✔ Validating Tailwind CSS.
+               ✔ 081-123-456-789
             </AnimatedSpan>
             <TypingAnimation className="text-black">
-              Success! Project initialization completed.
+               &copy; Copy 2027
             </TypingAnimation>
           </Terminal>
         </div>

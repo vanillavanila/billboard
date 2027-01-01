@@ -22,7 +22,7 @@ const Hero = () => {
       {/* Light Mode Hero */}
       <section className="relative mt-6 flex min-h-[560px] w-full flex-col justify-between overflow-hidden rounded-2xl border border-zinc-200/70 shadow-lg dark:hidden sm:mt-24 sm:block sm:h-[75vh] sm:max-h-[820px] lg:mt-28 xl:h-[80vh] xl:max-h-[920px]">
         <video
-          src="/assets/car_drive.mp4"
+          src="/assets/cras.mp4"
           autoPlay
           loop
           muted
@@ -30,8 +30,8 @@ const Hero = () => {
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none relative z-10 h-[120px] w-[85%] max-w-sm overflow-hidden pt-5 pl-4 sm:absolute sm:top-8 sm:left-8 sm:h-[180px] sm:w-auto sm:max-w-md sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
-          <VideoText src="/assets/cras.mp4">CARS</VideoText>
+        <div className="pointer-events-none relative z-10 h-[120px] w-[85%] max-w-sm overflow-hidden pt-5 pl-4 sm:top-8 sm:left-8 sm:h-[180px] sm:w-auto sm:max-w-md sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
+          <VideoText src="/assets/car_drive.mp4">CARS</VideoText>
         </div>
 
         <div className="relative z-20 mt-auto flex flex-col justify-end gap-4 bg-gradient-to-t from-black/75 via-black/40 to-transparent p-4 sm:absolute sm:inset-x-0 sm:bottom-0 sm:mt-0 sm:p-6 lg:flex-row lg:items-end lg:justify-between lg:gap-6 lg:p-10">
@@ -72,7 +72,7 @@ const Hero = () => {
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="pointer-events-none relative z-10 h-[120px] w-[75%] max-w-xs overflow-hidden pt-5 pl-4 sm:absolute sm:top-8 sm:left-8 sm:h-[170px] sm:w-auto sm:max-w-sm sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
+        <div className="pointer-events-none relative z-10 h-[120px] w-[75%] max-w-xs overflow-hidden pt-5 pl-4  sm:top-8 sm:left-8 sm:h-[170px] sm:w-auto sm:max-w-sm sm:pt-0 sm:pl-0 lg:max-w-xl xl:h-[220px] xl:max-w-2xl">
           <VideoText src="/assets/walppaper.mp4">PHONE</VideoText>
         </div>
 

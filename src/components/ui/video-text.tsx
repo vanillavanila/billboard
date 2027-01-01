@@ -78,7 +78,7 @@ export function VideoText({
   muted = true,
   loop = true,
   preload = "auto",
-  fontSize = 15,
+  fontSize = 25,
   fontWeight = "bold",
   textAnchor = "middle",
   dominantBaseline = "middle",
